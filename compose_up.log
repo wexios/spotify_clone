@@ -1,0 +1,62 @@
+﻿docker-compose : time="
+2026-02-25T20:41:40+05:
+30" level=warning msg="
+C:\\Users\\raymo\\Deskt
+op\\Spotfy_clone\\docke
+r-compose.yml: the 
+attribute `version` is 
+obsolete, it will be 
+ignored, please remove 
+it to avoid potential 
+confusion"
+At line:1 char:1
++ docker-compose up 
+2>&1 | Out-File 
+-FilePath 
+compose_up.log 
+-Encoding  ...
++ 
+~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (time="2026-02   
+ -2...tial confusio    
+n":String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+Attaching to spotify_clone_api, spotify_clone_db, spotify_clone_web
+Gracefully stopping... 
+(press Ctrl+C again to 
+force)
+ Container 
+spotify_clone_web  
+Stopping
+ Container 
+spotify_clone_web  
+Stopped
+ Container 
+spotify_clone_api  
+Stopping
+ Container 
+spotify_clone_api  
+Stopped
+ Container 
+spotify_clone_db  
+Stopping
+ Container 
+spotify_clone_db  
+Stopped
+Error response from 
+daemon: Ports are not 
+available: exposing 
+port TCP 0.0.0.0:3306 
+-> 0.0.0.0:0: listen 
+tcp 0.0.0.0:3306: 
+bind: Only one usage 
+of each socket address 
+(protocol/network 
+address/port) is 
+normally permitted.

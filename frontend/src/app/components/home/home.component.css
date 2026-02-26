@@ -1,0 +1,157 @@
+.home-container {
+    padding: 24px;
+    color: white;
+}
+
+.header-section h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+/* Quick Picks Top Section */
+.quick-picks {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.quick-card {
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+    height: 64px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.quick-card:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.quick-img {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, #450af5, #c4efd9);
+    margin-right: 16px;
+}
+
+.quick-card span {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.play-btn-small {
+    position: absolute;
+    right: 16px;
+    background-color: var(--spotify-green);
+    color: black;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    box-shadow: 0 8px 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.quick-card:hover .play-btn-small {
+    opacity: 1;
+}
+
+/* Tracks Grid Section */
+.section h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.track-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 24px;
+}
+
+.track-card {
+    background-color: #181818;
+    padding: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.track-card:hover {
+    background-color: #282828;
+}
+
+.card-img {
+    width: 100%;
+    aspect-ratio: 1;
+    background-color: #333;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.img-placeholder {
+    font-size: 48px;
+    color: #b3b3b3;
+}
+
+.play-btn-large {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background-color: var(--spotify-green);
+    color: black;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(8px);
+    box-shadow: 0 8px 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.track-card:hover .play-btn-large {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.play-btn-large:hover,
+.play-btn-small:hover {
+    transform: scale(1.05) translate(0) !important;
+    background-color: var(--spotify-green-hover);
+}
+
+.card-info h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-info p {
+    font-size: 14px;
+    color: #a7a7a7;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

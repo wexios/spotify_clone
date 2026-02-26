@@ -1,0 +1,16 @@
+﻿
+> frontend@0.0.0 build
+> ng build
+
+[33mÔØ»[39m Building...
+[32mÔ£ö[39m Building...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m        [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mmain-Z35UCPIJ.js[39m   [2m | [22m[2mmain[22m         [2m | [22m[36m305.41 kB[39m[2m | [22m               [36m78.93 kB[39m
+[32mstyles-OIGCI2Q5.css[39m[2m | [22m[2mstyles[22m       [2m | [22m[36m821 bytes[39m[2m | [22m              [36m821 bytes[39m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m[2m | [22m[1m306.23 kB[22m[2m | [22m               [1m79.75 kB[22m
+
+Application bundle generation complete. [2.714 seconds] - 2026-02-25T16:23:10.168Z
+
+Output location: C:\Users\raymo\Desktop\Spotfy_clone\frontend\dist\frontend
+

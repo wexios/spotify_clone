@@ -1,0 +1,120 @@
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--bg-base);
+    background: linear-gradient(180deg, rgba(30, 30, 30, 1) 0%, rgba(18, 18, 18, 1) 100%);
+    color: var(--text-primary);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    background-color: var(--bg-elevated);
+    padding: 48px;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 32px;
+}
+
+.logo {
+    font-size: 36px;
+    color: var(--spotify-green);
+}
+
+.brand h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 32px;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+input {
+    background-color: var(--bg-highlight);
+    border: 1px solid #727272;
+    border-radius: 4px;
+    color: white;
+    padding: 14px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: white;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: var(--spotify-green);
+    color: black;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 14px;
+    border-radius: 500px;
+    margin-top: 24px;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.1s;
+}
+
+.btn-submit:hover:not(:disabled) {
+    transform: scale(1.04);
+    background-color: var(--spotify-green-hover);
+}
+
+.btn-submit:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.error-msg {
+    color: #f15e6c;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.toggle-mode {
+    text-align: center;
+    margin-top: 32px;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.toggle-mode a {
+    color: white;
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.toggle-mode a:hover {
+    text-decoration: none;
+    color: var(--spotify-green);
+}

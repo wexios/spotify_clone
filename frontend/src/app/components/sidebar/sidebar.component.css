@@ -1,0 +1,86 @@
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: 8px;
+}
+
+.nav-links,
+.library {
+    background-color: var(--bg-elevated);
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+.library {
+    flex: 1;
+    /* Take up remaining height */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    color: var(--text-secondary);
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.nav-item:hover {
+    color: var(--text-primary);
+}
+
+.icon {
+    font-size: 24px;
+}
+
+/* Library Section */
+.library-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    color: var(--text-secondary);
+    font-weight: 700;
+    transition: color 0.2s ease;
+    cursor: pointer;
+}
+
+.library-header:hover {
+    color: var(--text-primary);
+}
+
+.add-btn {
+    margin-left: auto;
+    font-size: 20px;
+    color: var(--text-secondary);
+}
+
+.add-btn:hover {
+    color: var(--text-primary);
+}
+
+.playlist-list {
+    margin-top: 12px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.playlist-item {
+    color: var(--text-secondary);
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.playlist-item:hover {
+    background-color: var(--bg-highlight);
+    color: var(--text-primary);
+}

@@ -1,0 +1,32 @@
+<div class="sidebar">
+    <div class="nav-links">
+        <a routerLink="/" class="nav-item">
+            <span class="icon">🏠</span>
+            <span class="text">Home</span>
+        </a>
+        <a routerLink="/search" class="nav-item">
+            <span class="icon">🔍</span>
+            <span class="text">Search</span>
+        </a>
+    </div>
+
+    <div class="library">
+        <div class="lib-header">
+            <div class="lib-title">
+                <span class="lib-icon">📚</span> Your Library
+            </div>
+            <button class="lib-add-btn" (click)="createPlaylist()">+</button>
+        </div>
+
+        <!-- Playlists section -->
+        <div class="playlists">
+            <div class="playlist-item" *ngFor="let playlist of playlists">
+                <div class="playlist-img">♪</div>
+                <div class="playlist-info">
+                    <h4>{{ playlist.title }}</h4>
+                    <p>Playlist</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

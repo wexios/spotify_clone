@@ -1,0 +1,32 @@
+<div class="home-container">
+
+    <div class="header-section">
+        <h1>Good evening</h1>
+    </div>
+
+    <div class="quick-picks">
+        <div class="quick-card" *ngFor="let i of [1,2,3,4,5,6]">
+            <div class="quick-img"></div>
+            <span>Liked Songs</span>
+            <button class="play-btn-small">▶</button>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Recently played</h2>
+        <div class="track-grid">
+            <div class="track-card" *ngFor="let track of tracks" (click)="playTrack(track)">
+                <div class="card-img"
+                    [style.background-image]="'url(http://localhost:5000' + track.coverImagePath + ')'">
+                    <div class="img-placeholder" *ngIf="!track.coverImagePath">♪</div>
+                    <button class="play-btn-large">▶</button>
+                </div>
+                <div class="card-info">
+                    <h3>{{ track.title }}</h3>
+                    <p>{{ track.artist?.name || 'Unknown Artist' }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>

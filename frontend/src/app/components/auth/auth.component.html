@@ -1,0 +1,46 @@
+<div class="auth-container">
+    <div class="auth-card">
+        <div class="brand">
+            <span class="logo">♪</span>
+            <h1>Spotify Clone</h1>
+        </div>
+
+        <h2 class="title">{{ isLogin ? 'Log in to Spotify Clone' : 'Sign up for free to start listening.' }}</h2>
+
+        <form (submit)="onSubmit()" class="auth-form">
+
+            <div class="form-group" *ngIf="!isLogin">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" [(ngModel)]="username" placeholder="Enter a username."
+                    required />
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" [(ngModel)]="email" placeholder="name@domain.com"
+                    required />
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" [(ngModel)]="password" placeholder="Password"
+                    required />
+            </div>
+
+            <div class="error-msg" *ngIf="errorMessage">
+                {{ errorMessage }}
+            </div>
+
+            <button type="submit" class="btn-submit" [disabled]="isLoading">
+                {{ isLoading ? 'Retrieving...' : (isLogin ? 'Log In' : 'Sign Up') }}
+            </button>
+
+            <div class="toggle-mode">
+                <span *ngIf="isLogin">Don't have an account? <a (click)="toggleMode()">Sign up for Spotify
+                        Clone.</a></span>
+                <span *ngIf="!isLogin">Already have an account? <a (click)="toggleMode()">Log in here.</a></span>
+            </div>
+
+        </form>
+    </div>
+</div>

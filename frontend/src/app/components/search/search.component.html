@@ -1,0 +1,36 @@
+<div class="search-container">
+    <div class="search-header">
+        <div class="search-bar">
+            <span class="search-icon">🔍</span>
+            <input type="text" placeholder="What do you want to listen to?" [formControl]="searchControl" />
+        </div>
+    </div>
+
+    <div class="search-results">
+        <h2 *ngIf="searchResults.length > 0">Top results</h2>
+
+        <div class="results-grid" *ngIf="searchResults.length > 0">
+            <div class="track-row" *ngFor="let track of searchResults" (click)="playTrack(track)">
+                <div class="track-art">
+                    <div class="art-img"
+                        [style.background-image]="'url(http://localhost:5000' + track.coverImagePath + ')'"></div>
+                    <button class="row-play-btn">▶</button>
+                </div>
+                <div class="track-info">
+                    <h3>{{ track.title }}</h3>
+                    <p>{{ track.artist?.name || 'Unknown Artist' }}</p>
+                </div>
+                <div class="track-duration">
+                    <button class="add-to-playlist-btn" (click)="addToPlaylist(track, $event)">+</button>
+                    {{ track.durationMs | date:'mm:ss' }}
+                </div>
+            </div>
+        </div>
+
+        <div class="empty-state" *ngIf="searchResults.length === 0 && searchControl.value">
+            <h3>No results found for "{{ searchControl.value }}"</h3>
+            <p>Please make sure your words are spelled correctly or use less or different keywords.</p>
+        </div>
+
+    </div>
+</div>
